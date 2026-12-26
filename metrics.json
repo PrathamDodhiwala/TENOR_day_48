@@ -1,0 +1,10 @@
+{
+  "bond_count": 60,
+  "market_value_inr": 8318353.874874124,
+  "weighted_nominal_ytm": 0.07321674085683154,
+  "effective_duration": 5.924646209845061,
+  "effective_convexity": 73.74127049213996,
+  "portfolio_dv01_inr": 4928.330375692295,
+  "government_weight": 0.34261079749380563,
+  "corporate_weight": 0.6573892025061943
+}

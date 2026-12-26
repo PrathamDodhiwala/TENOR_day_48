@@ -1,0 +1,61 @@
+bond_id,issuer,sector,rating,issuer_type,bond_type,currency,valuation_date,last_coupon_date,maturity_date,face_value,coupon_rate,coupon_frequency,day_count,maturity_years,accrued_fraction,floating_margin,first_coupon_fixing,call_years,call_price,source_classification
+TN001,Synthetic Treasury,Government,SOV,government,zero,INR,2026-12-17,2026-12-17,2028-12-17,100,0,1,30/360 same-day months,2,0,0,0,,,synthetic
+TN002,Synthetic Technology Issuer 2,Technology,AAA,corporate,fixed,INR,2026-12-17,2026-11-17,2046-11-17,100,0.05,2,30/360 same-day months,19.9166666667,0.166666666667,0,0.05,,,synthetic
+TN003,Synthetic Manufacturing Issuer 3,Manufacturing,AA,corporate,fixed,INR,2026-12-17,2026-12-17,2033-12-17,100,0.055,4,30/360 same-day months,7,0,0,0.055,,,synthetic
+TN004,Synthetic Treasury,Government,SOV,government,fixed,INR,2026-12-17,2026-12-17,2029-12-17,100,0.06,2,30/360 same-day months,3,0,0,0.06,,,synthetic
+TN005,Synthetic Consumer Issuer 5,Consumer,A,corporate,fixed,INR,2026-12-17,2026-12-17,2051-12-17,100,0.065,2,30/360 same-day months,25,0,0,0.065,,,synthetic
+TN006,Synthetic Healthcare Issuer 1,Healthcare,A,corporate,fixed,INR,2026-12-17,2026-11-17,2036-11-17,100,0.07,4,30/360 same-day months,9.91666666667,0.333333333333,0,0.07,,,synthetic
+TN007,Synthetic Treasury,Government,SOV,government,fixed,INR,2026-12-17,2026-12-17,2030-12-17,100,0.075,4,30/360 same-day months,4,0,0,0.075,,,synthetic
+TN008,Synthetic Financials Issuer 3,Financials,BBB,corporate,zero,INR,2026-12-17,2026-12-17,2056-12-17,100,0,1,30/360 same-day months,30,0,0,0,,,synthetic
+TN009,Synthetic Technology Issuer 4,Technology,AAA,corporate,floating,INR,2026-12-17,2026-12-17,2041-12-17,100,0.0604472118743,4,30/360 same-day months,15,0,0.004,0.0604472118743,,,synthetic
+TN010,Synthetic Treasury,Government,SOV,government,fixed,INR,2026-12-17,2026-11-17,2031-11-17,100,0.045,1,30/360 same-day months,4.91666666667,0.0833333333333,0,0.045,,,synthetic
+TN011,Synthetic Energy Issuer 1,Energy,AA,corporate,fixed,INR,2026-12-17,2026-12-17,2028-12-17,100,0.05,2,30/360 same-day months,2,0,0,0.05,,,synthetic
+TN012,Synthetic Consumer Issuer 2,Consumer,AA,corporate,amortising,INR,2026-12-17,2026-12-17,2046-12-17,100,0.055,4,30/360 same-day months,20,0,0,0.055,,,synthetic
+TN013,Synthetic Treasury,Government,SOV,government,fixed,INR,2026-12-17,2026-12-17,2033-12-17,100,0.06,2,30/360 same-day months,7,0,0,0.06,,,synthetic
+TN014,Synthetic Infrastructure Issuer 4,Infrastructure,A,corporate,callable,INR,2026-12-17,2026-11-17,2029-11-17,100,0.065,2,30/360 same-day months,2.91666666667,0.166666666667,0,0.065,1.41666666667,100,synthetic
+TN015,Synthetic Financials Issuer 5,Financials,BBB,corporate,zero,INR,2026-12-17,2026-12-17,2051-12-17,100,0,1,30/360 same-day months,25,0,0,0,,,synthetic
+TN016,Synthetic Treasury,Government,SOV,government,fixed,INR,2026-12-17,2026-12-17,2036-12-17,100,0.075,4,30/360 same-day months,10,0,0,0.075,,,synthetic
+TN017,Synthetic Manufacturing Issuer 2,Manufacturing,AAA,corporate,floating,INR,2026-12-17,2026-12-17,2030-12-17,100,0.0604472118743,4,30/360 same-day months,4,0,0.004,0.0604472118743,,,synthetic
+TN018,Synthetic Energy Issuer 3,Energy,AAA,corporate,fixed,INR,2026-12-17,2026-11-17,2056-11-17,100,0.085,4,30/360 same-day months,29.9166666667,0.333333333333,0,0.085,,,synthetic
+TN019,Synthetic Treasury,Government,SOV,government,fixed,INR,2026-12-17,2026-12-17,2041-12-17,100,0.045,1,30/360 same-day months,15,0,0,0.045,,,synthetic
+TN020,Synthetic Healthcare Issuer 5,Healthcare,AA,corporate,fixed,INR,2026-12-17,2026-12-17,2031-12-17,100,0.05,2,30/360 same-day months,5,0,0,0.05,,,synthetic
+TN021,Synthetic Infrastructure Issuer 1,Infrastructure,A,corporate,fixed,INR,2026-12-17,2026-12-17,2028-12-17,100,0.055,4,30/360 same-day months,2,0,0,0.055,,,synthetic
+TN022,Synthetic Treasury,Government,SOV,government,zero,INR,2026-12-17,2026-12-17,2046-12-17,100,0,1,30/360 same-day months,20,0,0,0,,,synthetic
+TN023,Synthetic Technology Issuer 3,Technology,BBB,corporate,amortising,INR,2026-12-17,2026-12-17,2033-12-17,100,0.065,2,30/360 same-day months,7,0,0,0.065,,,synthetic
+TN024,Synthetic Manufacturing Issuer 4,Manufacturing,BBB,corporate,fixed,INR,2026-12-17,2026-12-17,2029-12-17,100,0.07,4,30/360 same-day months,3,0,0,0.07,,,synthetic
+TN025,Synthetic Treasury,Government,SOV,government,floating,INR,2026-12-17,2026-12-17,2051-12-17,100,0.0604472118743,4,30/360 same-day months,25,0,0.004,0.0604472118743,,,synthetic
+TN026,Synthetic Consumer Issuer 1,Consumer,AAA,corporate,fixed,INR,2026-12-17,2026-11-17,2036-11-17,100,0.08,2,30/360 same-day months,9.91666666667,0.166666666667,0,0.08,,,synthetic
+TN027,Synthetic Healthcare Issuer 2,Healthcare,AA,corporate,callable,INR,2026-12-17,2026-12-17,2030-12-17,100,0.085,4,30/360 same-day months,4,0,0,0.085,2,100,synthetic
+TN028,Synthetic Treasury,Government,SOV,government,fixed,INR,2026-12-17,2026-12-17,2056-12-17,100,0.045,1,30/360 same-day months,30,0,0,0.045,,,synthetic
+TN029,Synthetic Financials Issuer 4,Financials,A,corporate,zero,INR,2026-12-17,2026-12-17,2041-12-17,100,0,1,30/360 same-day months,15,0,0,0,,,synthetic
+TN030,Synthetic Technology Issuer 5,Technology,A,corporate,fixed,INR,2026-12-17,2026-11-17,2031-11-17,100,0.055,4,30/360 same-day months,4.91666666667,0.333333333333,0,0.055,,,synthetic
+TN031,Synthetic Treasury,Government,SOV,government,fixed,INR,2026-12-17,2026-12-17,2028-12-17,100,0.06,2,30/360 same-day months,2,0,0,0.06,,,synthetic
+TN032,Synthetic Energy Issuer 2,Energy,BBB,corporate,fixed,INR,2026-12-17,2026-12-17,2046-12-17,100,0.065,2,30/360 same-day months,20,0,0,0.065,,,synthetic
+TN033,Synthetic Consumer Issuer 3,Consumer,AAA,corporate,floating,INR,2026-12-17,2026-12-17,2033-12-17,100,0.0604472118743,4,30/360 same-day months,7,0,0.004,0.0604472118743,,,synthetic
+TN034,Synthetic Treasury,Government,SOV,government,amortising,INR,2026-12-17,2026-11-17,2029-11-17,100,0.075,4,30/360 same-day months,2.91666666667,0.333333333333,0,0.075,,,synthetic
+TN035,Synthetic Infrastructure Issuer 5,Infrastructure,AA,corporate,fixed,INR,2026-12-17,2026-12-17,2051-12-17,100,0.08,2,30/360 same-day months,25,0,0,0.08,,,synthetic
+TN036,Synthetic Financials Issuer 1,Financials,AA,corporate,zero,INR,2026-12-17,2026-12-17,2036-12-17,100,0,1,30/360 same-day months,10,0,0,0,,,synthetic
+TN037,Synthetic Treasury,Government,SOV,government,fixed,INR,2026-12-17,2026-12-17,2030-12-17,100,0.045,1,30/360 same-day months,4,0,0,0.045,,,synthetic
+TN038,Synthetic Manufacturing Issuer 3,Manufacturing,A,corporate,fixed,INR,2026-12-17,2026-11-17,2056-11-17,100,0.05,2,30/360 same-day months,29.9166666667,0.166666666667,0,0.05,,,synthetic
+TN039,Synthetic Energy Issuer 4,Energy,BBB,corporate,fixed,INR,2026-12-17,2026-12-17,2041-12-17,100,0.055,4,30/360 same-day months,15,0,0,0.055,,,synthetic
+TN040,Synthetic Treasury,Government,SOV,government,fixed,INR,2026-12-17,2026-12-17,2031-12-17,100,0.06,2,30/360 same-day months,5,0,0,0.06,,,synthetic
+TN041,Synthetic Healthcare Issuer 1,Healthcare,AAA,corporate,floating,INR,2026-12-17,2026-12-17,2028-12-17,100,0.0604472118743,4,30/360 same-day months,2,0,0.004,0.0604472118743,,,synthetic
+TN042,Synthetic Infrastructure Issuer 2,Infrastructure,AAA,corporate,fixed,INR,2026-12-17,2026-11-17,2046-11-17,100,0.07,4,30/360 same-day months,19.9166666667,0.333333333333,0,0.07,,,synthetic
+TN043,Synthetic Treasury,Government,SOV,government,zero,INR,2026-12-17,2026-12-17,2033-12-17,100,0,1,30/360 same-day months,7,0,0,0,,,synthetic
+TN044,Synthetic Technology Issuer 4,Technology,AA,corporate,fixed,INR,2026-12-17,2026-12-17,2029-12-17,100,0.08,2,30/360 same-day months,3,0,0,0.08,,,synthetic
+TN045,Synthetic Manufacturing Issuer 5,Manufacturing,A,corporate,amortising,INR,2026-12-17,2026-12-17,2051-12-17,100,0.085,4,30/360 same-day months,25,0,0,0.085,,,synthetic
+TN046,Synthetic Treasury,Government,SOV,government,fixed,INR,2026-12-17,2026-11-17,2036-11-17,100,0.045,1,30/360 same-day months,9.91666666667,0.0833333333333,0,0.045,,,synthetic
+TN047,Synthetic Consumer Issuer 2,Consumer,BBB,corporate,fixed,INR,2026-12-17,2026-12-17,2030-12-17,100,0.05,2,30/360 same-day months,4,0,0,0.05,,,synthetic
+TN048,Synthetic Healthcare Issuer 3,Healthcare,BBB,corporate,fixed,INR,2026-12-17,2026-12-17,2056-12-17,100,0.055,4,30/360 same-day months,30,0,0,0.055,,,synthetic
+TN049,Synthetic Treasury,Government,SOV,government,floating,INR,2026-12-17,2026-12-17,2041-12-17,100,0.0604472118743,4,30/360 same-day months,15,0,0.004,0.0604472118743,,,synthetic
+TN050,Synthetic Financials Issuer 5,Financials,AAA,corporate,zero,INR,2026-12-17,2026-12-17,2031-12-17,100,0,1,30/360 same-day months,5,0,0,0,,,synthetic
+TN051,Synthetic Technology Issuer 1,Technology,AA,corporate,fixed,INR,2026-12-17,2026-12-17,2028-12-17,100,0.07,4,30/360 same-day months,2,0,0,0.07,,,synthetic
+TN052,Synthetic Treasury,Government,SOV,government,fixed,INR,2026-12-17,2026-12-17,2046-12-17,100,0.075,4,30/360 same-day months,20,0,0,0.075,,,synthetic
+TN053,Synthetic Energy Issuer 3,Energy,A,corporate,callable,INR,2026-12-17,2026-12-17,2033-12-17,100,0.08,2,30/360 same-day months,7,0,0,0.08,3.5,100,synthetic
+TN054,Synthetic Consumer Issuer 4,Consumer,A,corporate,fixed,INR,2026-12-17,2026-11-17,2029-11-17,100,0.085,4,30/360 same-day months,2.91666666667,0.333333333333,0,0.085,,,synthetic
+TN055,Synthetic Treasury,Government,SOV,government,fixed,INR,2026-12-17,2026-12-17,2051-12-17,100,0.045,1,30/360 same-day months,25,0,0,0.045,,,synthetic
+TN056,Synthetic Infrastructure Issuer 1,Infrastructure,BBB,corporate,amortising,INR,2026-12-17,2026-12-17,2036-12-17,100,0.05,2,30/360 same-day months,10,0,0,0.05,,,synthetic
+TN057,Synthetic Financials Issuer 2,Financials,AAA,corporate,zero,INR,2026-12-17,2026-12-17,2030-12-17,100,0,1,30/360 same-day months,4,0,0,0,,,synthetic
+TN058,Synthetic Treasury,Government,SOV,government,fixed,INR,2026-12-17,2026-11-17,2056-11-17,100,0.06,2,30/360 same-day months,29.9166666667,0.166666666667,0,0.06,,,synthetic
+TN059,Synthetic Manufacturing Issuer 4,Manufacturing,AA,corporate,fixed,INR,2026-12-17,2026-12-17,2041-12-17,100,0.065,2,30/360 same-day months,15,0,0,0.065,,,synthetic
+TN060,Synthetic Energy Issuer 5,Energy,AA,corporate,fixed,INR,2026-12-17,2026-12-17,2031-12-17,100,0.07,4,30/360 same-day months,5,0,0,0.07,,,synthetic

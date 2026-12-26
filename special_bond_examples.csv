@@ -1,0 +1,5 @@
+example,face,annual_coupon,index_ratio,output,formula,note
+inflation-linked indexed principal,100,0.02,1.08,108,face * index_ratio,simplified no lag/floor
+inflation-linked annual coupon,100,0.02,1.08,2.16,face * index_ratio * coupon,simplified no lag/floor
+zero coupon at 0% yield,100,0,,100,100/(1+0)^5,5 years
+negative yield zero coupon,100,0,,105.153571281,100/(1-0.01)^5,annual compounding
